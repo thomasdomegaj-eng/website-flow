@@ -8,11 +8,11 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "FLOWCOAT | Powder Coating Sydney", template: "%s | FLOWCOAT" },
-  description: "Commercial powder coating for metal parts, fabrications, architectural metalwork and production batches across Sydney.",
+  title: { default: "FLOWCOAT | Powder Coating Sydney & St Marys", template: "%s | FLOWCOAT" },
+  description: "Commercial powder coating in St Marys, Sydney for metal parts, fabrications, architectural metalwork, production batches and oversized components.",
   openGraph: {
-    title: "FLOWCOAT | Powder Coating Sydney",
-    description: "Professional powder coating for metal parts across Sydney.",
+    title: "FLOWCOAT | Powder Coating Sydney & St Marys",
+    description: "Commercial powder coating from St Marys for metal parts, fabrications, architectural metalwork and production batches across Sydney.",
     url: siteUrl,
     siteName: "FLOWCOAT",
     type: "website",
@@ -24,10 +24,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     name: business.name,
-    description: "Commercial powder coating for metal parts, fabrications and production batches.",
+    description: "Commercial powder coating in St Marys for metal parts, fabrications, architectural metalwork, production batches and oversized components.",
     telephone: business.phoneHref,
     email: business.email,
-    sameAs: [business.instagramUrl],
+    logo: `${siteUrl}/assets/brand/flowcoat-master-logo.png`,\n    sameAs: [business.instagramUrl],
     address: {
       "@type": "PostalAddress",
       ...business.address,
