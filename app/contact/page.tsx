@@ -16,6 +16,8 @@ export default function Contact() {
         label="Contact"
         title="Start with the job details."
         intro="Call or email Flowcoat directly, or send the job details needed for a proper review and quotation."
+        image="/assets/facility/powder-stock.jpg"
+        imagePosition="center 52%"
       />
       <section className="wrap grid gap-8 py-16 md:grid-cols-2">
         <article className="bg-[var(--brand)] p-8">
